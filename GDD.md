@@ -26,15 +26,18 @@ Puzzle - It's mainly in the 3d aspect of the game and helps with finishing the l
 ### Game Flow
 The Typical game flow will be normally quite linear. You have the goal established, which is retrieving the ancient relic, from there you'll be given a portion of the new mechanics, which helps you progress further into the different sections of the game. On entering the sections, you'll encounter 3 things consistently:
 
--Enemies
--A puzzle or puzzles
-- Platforming
+* Enemies
+* A puzzle or puzzles
+* Platforming
+
+
+
 And once the "level" is over, the same basic sequence will happen.
 
 ### Characters
--The fisherman: The main character of the story, he's the one that draw XXX's attention, making him kind of his "aspect" to take on the task of retrieving the relic in the manor.
--XXX:A cosmic being, eldritch horror, ancient god, who goes by many names. His appearance isn't really what he actually looks like, it's just what our fragile human minds can kind of make out of his shape. He tricks us to believe the relic is really his and ultimately betrays us.
--XXX2: Another ancient deity and the true owner of the relic. He doesn't appear but at the end of the game we are told that the mansion we've been exploring all along belongs to him.
+* The fisherman: The main character of the story, he's the one that draw XXX's attention, making him kind of his "aspect" to take on the task of retrieving the relic in the manor.
+* XXX:A cosmic being, eldritch horror, ancient god, who goes by many names. His appearance isn't really what he actually looks like, it's just what our fragile human minds can kind of make out of his shape. He tricks us to believe the relic is really his and ultimately betrays us.
+* XXX2: Another ancient deity and the true owner of the relic. He doesn't appear but at the end of the game we are told that the mansion we've been exploring all along belongs to him.
 
 ### Enemies
 
