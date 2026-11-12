@@ -1,9 +1,9 @@
 ## Introduction
-PLACEHOLDER is a 3rd person experience for PC. The protagonist is XXX, a fisherman who's whole life and perspective changes as he is reached by an elder god.
+Manifest is a 3rd person experience for PC. The protagonist is XXX, a fisherman who's whole life and perspective changes as he is reached by an elder god.
 
 
 ### Background
-XXX is a game made by ShadowMinion, made for the "GameOff 2026" 
+Manifest is a game made by ShadowMinion, made for the "GameOff 2026" 
 The theme for this jam is "shift" so we decided to make a 2d game that when you press shift, the whole perspective changes and the camera moves to reveal that in reality it is 3d. It's a platformer 2d mixed with puzzle solving in 3d.
 
 ### Description
@@ -56,7 +56,7 @@ PONER FOTO CHART DECISIONES MENU OPCIONES
 asd
 
 ### Sound effects & Music
-
+Every track is completely original made by one of our members. The music embodies the vastity of the ocean and its unexplored depths, putting the player in a mixed state between calm and anxious.    
 
 ## Story
 
